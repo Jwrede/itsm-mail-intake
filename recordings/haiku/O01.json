@@ -1,0 +1,18 @@
+{
+ "case": "O01",
+ "cost_usd": 0.0004768,
+ "duration_ms": 1936,
+ "effort": null,
+ "key": "7079fff5a837c01c",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "confidence": "high",
+  "decision": "new",
+  "reason": "A person reports a new hardware failure (keyboard damaged by spilled coffee, keys E, R and space dead) and requests a replacement; the candidate list is empty, so nothing existing covers it.",
+  "ticket": 0
+ },
+ "prompt": "<candidates>\n\n</candidates>\n\n<thread_hint>none</thread_hint>\n\n<mail>\nFrom: Tobias Wendlandt <tobias.wendlandt@nordkurs-logistik.example>\nSubject: Tastatur kaputt\n\nKaffee über die Tastatur gekippt, jetzt gehen E, R und die Leertaste nicht mehr. Bitte schnell Ersatz, so kann ich nicht arbeiten.\n</mail>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,24 @@
+[project]
+name = "itsm-mail-intake"
+version = "0.1.0"
+description = "LLM mail intake agent for GLPI (ITSM): follow-ups, duplicates and auto-replies in the service desk mailbox, measured end to end against GLPI's own mail collector"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+mail-intake = "mail_intake.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

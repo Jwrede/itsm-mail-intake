@@ -1,0 +1,18 @@
+{
+ "config": "rules",
+ "cost_usd": 0.0,
+ "desk_tickets": [],
+ "folders": {
+  "Accepted": 0,
+  "INBOX": 0,
+  "Ignored": 11,
+  "Processed": 78,
+  "Refused": 0,
+  "Review": 0
+ },
+ "followups": 25,
+ "latencies_ms": [],
+ "links": 0,
+ "model_calls": 0,
+ "tickets": 53
+}

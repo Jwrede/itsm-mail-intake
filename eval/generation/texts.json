@@ -1,0 +1,608 @@
+{
+ "model": "claude-opus-5-5",
+ "cost_usd": 0.5133289999999999,
+ "specs": [
+  {
+   "id": "M01",
+   "language": "German",
+   "sender": "Tobias Wendlandt",
+   "context": "Earlier mail by Tobias Wendlandt (subject \"Tastatur kaputt\"):\nKaffee über die Tastatur gekippt, jetzt gehen E, R und die Leertaste nicht mehr. Bitte schnell Ersatz, so kann ich nicht arbeiten.\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M02",
+   "language": "German",
+   "sender": "Markus Oberle",
+   "context": "Earlier mail by Markus Oberle (subject \"Softwarecenter Fehler\"):\nDas Softwarecenter bringt beim Installieren von 7-Zip schon wieder nur \"Installation fehlgeschlagen (0x87D00607)\". Eilt nicht, nervt aber langsam.\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M04",
+   "language": "German",
+   "sender": "Frank Oberdieck",
+   "context": "Earlier mail by Frank Oberdieck (subject \"WLAN im Besprechungsraum Elbe nicht verfügbar\"):\nHallo,\n\nim Besprechungsraum \"Elbe\" (1. OG) wird mir das Büro-WLAN auf meinem Laptop gar nicht angezeigt, nur das Gästenetz. Ich habe dort am kommenden Donnerstag die Quartalspräsentation vor der Geschäftsleitung und brauche Zugriff auf unsere Laufwerke.\nIch erwarte, dass das bis dahin erledigt ist. Bitte kurze Rückmeldung, wer sich darum kümmert.\n\nF. Oberdieck\nBereichsleiter Kontraktlogistik\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Laptop-Akku haelt nicht\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M05",
+   "language": "English",
+   "sender": "Oliver Brandstatter",
+   "context": "Earlier mail by Oliver Brandstatter (subject \"Teams status permanently showing \"Away\"\"):\nDear Service Desk,\nSince this morning, my Microsoft Teams status has been stuck on \"Away\", even though I am actively working at my PC. Setting the status manually to \"Available\" only lasts for a few seconds before it switches back.\nAs I coordinate carrier escalations, colleagues and partners rely on my status to know whether they can reach me, and several have already assumed I was unavailable today. I have already signed out and restarted Teams, without success.\nI would appreciate it if you could look into this as soon as possible.\nBest regards,\nOliver Brandstätter\nTransport Coordinator\nPhone: +49 511 555 4402\nSite: Hannover\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"WLAN im Lager bricht ab\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M06",
+   "language": "German",
+   "sender": "Melanie Dreyer",
+   "context": "Earlier mail by Melanie Dreyer (subject \"WLAN weg nach Passwortänderung\"):\nSeit der Passwortänderung heute früh kommt keiner von uns in der Disposition mehr ins WLAN, wir können seit einer Stunde keine Touren freigeben – bitte sofort fixen.\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M07",
+   "language": "English",
+   "sender": "Jana Moeller",
+   "context": "Earlier mail by Henrik Albers (subject \"URGENT: Complete network outage at Bremen site\"):\nDear Service Desk team,\nAs of approximately 07:40 this morning, the entire Bremen site has lost its network connection. No PC in the office or the warehouse can reach the network, and all handheld scanners show \"no connection\", so we cannot book any inbound or outbound goods.\nThe trucks for the morning tours are waiting at the gates, and loading is at a standstill for all shifts. Rebooting switches in our server room did not help.\nI would be very grateful if you could look into this immediately. I am reachable by mobile at any time.\nKind regards,\nHenrik Albers\nSite Manager, Bremen\nPhone: +49 421 555 0100 (mobile: +49 151 555 0199)\nSite: Bremen, Hafenstraße distribution centre\n",
+   "task": "A DIFFERENT employee, Jana Moeller, who does not know about the earlier mail, reports the same problem in their own words from their own point of view. New subject. No reference to the earlier mail.",
+   "needs_subject": true
+  },
+  {
+   "id": "M08",
+   "language": "German",
+   "sender": "Kevin Lubbers",
+   "context": "Earlier mail by Kevin Lubbers (subject \"passwort ändern\"):\nhallo wollt mein passwort ändern aber kommt immer passwort erfüllt nicht die richtlinen ich hab schon sonderzeichen und zahlen drin was wollen die noch wie lang muss das sein und darf ich das alte mit andrer zahl nehmen eilt nicht danke kevin\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M09",
+   "language": "German",
+   "sender": "Kevin Sander",
+   "context": "Earlier mail by Kevin Sander (subject \"headset neuer mitarbeiter\"):\nhallo\nwir bekommen ab 1 jan eine neue kollegin im callcenter frau yilmaz die braucht noch ein headset wie die andren haben\nkönnt ihr das bis dahin hinlegen ist nicht eilig\ndanke kevin\n\nvon meinem handy gesendet\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M10",
+   "language": "English",
+   "sender": "Andrzej Nowicki",
+   "context": "Earlier mail by Andrzej Nowicki (subject \"URGENT – no emails coming in for whole company\"):\nHello IT,\nsince 9:00 this morning no one is getting emails. Not me, not my team, also other departments say same. Sending is maybe working but nothing is coming in. Customers call us and say they send orders by email but we don't have it. This is very big problem, all dispatch work is stop. Please fix as fast as possible!\nAndrzej Nowicki, Disposition\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M11",
+   "language": "German",
+   "sender": "Jana Witthoft",
+   "context": "Earlier mail by Jana Witthoft (subject \"Outlook fragt ständig nach Passwort\"):\nGuten Tag,\nmein Outlook fragt seit heute Morgen alle paar Minuten nach meinem Passwort. Ich gebe es ein, kurz danach kommt die Abfrage erneut.\nIch habe um 15 Uhr ein Angebot an einen Großkunden zu versenden und kann so nicht vernünftig arbeiten.\nBitte kümmern Sie sich umgehend darum und rufen Sie mich an.\nF. Hellweger\nVertriebsleiter Nord\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M13",
+   "language": "German",
+   "sender": "Jana Witthoft",
+   "context": "Earlier mail by Jana Witthoft (subject \"WG: Tourenpläne KW 51\"):\n---------- Weitergeleitete Nachricht ----------\nVon: Thomas Riedel\nGesendet: Donnerstag, 10. Dezember 2026 09:40\nBetreff: Tourenpläne KW 51\nHallo Jana, kannst du die Tourenpläne für KW 51 bis heute Nachmittag im Ordner Disposition\\Touren ablegen? Danke, Thomas\n----------------------------------------------\nHallo zusammen,\nich komme seit heute nicht mehr auf den Ordner Disposition\\Touren, es kommt nur \"Zugriff verweigert\". Gestern ging das noch ganz normal.\nKönnt ihr bitte prüfen, was da los ist? Ich muss die Pläne heute noch ablegen.\nViele Grüße\nJana Witthöft\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M14",
+   "language": "German",
+   "sender": "Markus Heidtmann",
+   "context": "Earlier mail by Markus Heidtmann (subject \"Netzwerkdose Disposition schon wieder tot\"):\nDie Netzwerkdosen an unserer Tischinsel in der Disposition gehen schon wieder nicht, keiner von uns vieren hat am Platz Netz. Wir hängen jetzt halt alle im WLAN, aber bitte schaut euch das irgendwann diese Woche mal an.\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M15",
+   "language": "German",
+   "sender": "Annegret Wiesenthal",
+   "context": "Earlier mail by Annegret Wiesenthal (subject \"SAP Meldung keine Berechtigung\"):\nGuten Tag,\nich will in SAP eine Transaktion VL02N machen für Lieferung ändern. Aber kommt Meldung \"Sie haben keine Berechtigung für Transaktion VL02N\". Letzte Woche es hat funktioniert, ich habe gleiche Arbeit gemacht. Ich weiß nicht warum jetzt nicht. Ich muss heute noch paar Lieferungen ändern, bitte helfen Sie.\nMit freundlichen Grüßen\nOlena Kravchenko, Versand\n",
+   "task": "The same person uses the reply button on the service desk notification about this earlier problem, but writes about a DIFFERENT, unrelated problem: \"Outlook-Signatur\". The earlier problem is not mentioned, or only in half a sentence. Body only.",
+   "needs_subject": false
+  },
+  {
+   "id": "M17",
+   "language": "German",
+   "sender": "Kevin Sander",
+   "context": "Earlier mail by Kevin Sander (subject \"headset neuer mitarbeiter\"):\nhallo\nwir bekommen ab 1 jan eine neue kollegin im callcenter frau yilmaz die braucht noch ein headset wie die andren haben\nkönnt ihr das bis dahin hinlegen ist nicht eilig\ndanke kevin\n\nvon meinem handy gesendet\n",
+   "task": "The same person uses the reply button on the service desk notification about this earlier problem, but writes about a DIFFERENT, unrelated problem: \"Laptop-Akku haelt nicht\". The earlier problem is not mentioned, or only in half a sentence. Body only.",
+   "needs_subject": false
+  },
+  {
+   "id": "M18",
+   "language": "German",
+   "sender": "Tobias Renner",
+   "context": "Earlier mail by Dr Annette Pfisterer (subject \"Fehler beim Sichern von Auslieferungen in VL01N\"):\nSehr geehrte Damen und Herren,\nseit heute Vormittag gegen 10 Uhr können wir in unserem Team keine Auslieferungen mehr über die Transaktion VL01N anlegen. Nach der Eingabe aller Daten erscheint beim Sichern eine Fehlermeldung, und die Lieferung wird nicht gespeichert.\nBetroffen sind alle fünf Mitarbeiterinnen und Mitarbeiter im Versand, unabhängig vom Kundenauftrag. Bereits angelegte Lieferungen lassen sich weiterhin anzeigen.\nDie heutigen Sendungen bereiten wir vorerst manuell vor. Wir wären Ihnen jedoch dankbar, wenn Sie das Problem im Laufe des Tages prüfen könnten, da sich sonst die Abholungen verzögern.\nEinen Screenshot der Meldung sende ich Ihnen gerne nach.\nMit freundlichen Grüßen\n\nDr. Annette Pfisterer\nTeamleiterin Versandabwicklung\nTel.: intern 2318\nStandort Kassel-Nord\n",
+   "task": "A DIFFERENT employee, Tobias Renner, who does not know about the earlier mail, reports the same problem in their own words from their own point of view. New subject. No reference to the earlier mail.",
+   "needs_subject": true
+  },
+  {
+   "id": "M21",
+   "language": "German",
+   "sender": "Dr Annette Pfisterer",
+   "context": "Earlier mail by Dr Annette Pfisterer (subject \"Fehler beim Sichern von Auslieferungen in VL01N\"):\nSehr geehrte Damen und Herren,\nseit heute Vormittag gegen 10 Uhr können wir in unserem Team keine Auslieferungen mehr über die Transaktion VL01N anlegen. Nach der Eingabe aller Daten erscheint beim Sichern eine Fehlermeldung, und die Lieferung wird nicht gespeichert.\nBetroffen sind alle fünf Mitarbeiterinnen und Mitarbeiter im Versand, unabhängig vom Kundenauftrag. Bereits angelegte Lieferungen lassen sich weiterhin anzeigen.\nDie heutigen Sendungen bereiten wir vorerst manuell vor. Wir wären Ihnen jedoch dankbar, wenn Sie das Problem im Laufe des Tages prüfen könnten, da sich sonst die Abholungen verzögern.\nEinen Screenshot der Meldung sende ich Ihnen gerne nach.\nMit freundlichen Grüßen\n\nDr. Annette Pfisterer\nTeamleiterin Versandabwicklung\nTel.: intern 2318\nStandort Kassel-Nord\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Handy fuer neuen Kollegen\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M22",
+   "language": "German",
+   "sender": "Nicole Behrens",
+   "context": "Earlier mail by Nicole Behrens (subject \"VPN zuhause extrem langsam\"):\nVPN von zuhause ist seit Tagen schneckenlangsam, Dateien öffnen dauert ewig – nervt, geht aber irgendwie.\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M23",
+   "language": "German",
+   "sender": "Annegret Wiesenthal",
+   "context": "Earlier mail by Annegret Wiesenthal (subject \"SAP Meldung keine Berechtigung\"):\nGuten Tag,\nich will in SAP eine Transaktion VL02N machen für Lieferung ändern. Aber kommt Meldung \"Sie haben keine Berechtigung für Transaktion VL02N\". Letzte Woche es hat funktioniert, ich habe gleiche Arbeit gemacht. Ich weiß nicht warum jetzt nicht. Ich muss heute noch paar Lieferungen ändern, bitte helfen Sie.\nMit freundlichen Grüßen\nOlena Kravchenko, Versand\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M24",
+   "language": "German",
+   "sender": "Frank Osterhagen",
+   "context": "Earlier mail by Frank Osterhagen (subject \"Bitte um Zugang und Berechtigungen\"):\nSehr geehrte Kolleginnen und Kollegen,\n\nich habe zum 1. Dezember die Stellvertretung der Einkaufsleitung übernommen und benötige daher bitte den entsprechenden Zugang und die Berechtigungen.\nKonkret geht es darum, dass ich Bestellungen in SAP freigeben können muss, wenn Herr Albers abwesend ist. Derzeit kann ich Bestellungen zwar ansehen, die Freigabe ist für mich aber nicht möglich. Die Zustimmung von Herrn Albers kann ich gern nachreichen.\n\nVielen Dank im Voraus.\n\nMit freundlichen Grüßen\n\nFrank Osterhagen\nStellv. Leitung Einkauf\nTel.: intern 2290\nStandort: Hannover, Logistikzentrum Süd\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Outlook-Signatur\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M26",
+   "language": "German",
+   "sender": "Christine Haberland",
+   "context": "Earlier mail by Christine Haberland (subject \"Keine VPN-Verbindung für gesamten Außendienst seit heute Morgen\"):\nSehr geehrte Damen und Herren,\n\nseit heute Morgen ca. 7:30 Uhr kann sich niemand aus unserem Außendienst mehr per VPN verbinden. Der Client meldet bei allen \"Verbindung zum Gateway fehlgeschlagen\". Betroffen sind nach meinem Stand rund 60 Kolleginnen und Kollegen bundesweit, die damit weder Aufträge erfassen noch auf Kundendaten zugreifen können. Neustarts und andere Netze (Hotspot, Hotel-WLAN) haben nichts geändert.\nIch bitte Sie dringend um schnellstmögliche Prüfung und eine kurze Rückmeldung, wann mit einer Lösung zu rechnen ist.\n\nMit freundlichen Grüßen\nChristine Haberland\nLeiterin Vertrieb Außendienst\nTel.: intern 2417\nStandort Bremen, Verwaltungsgebäude\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M27",
+   "language": "German",
+   "sender": "Uwe Brandes",
+   "context": "Earlier mail by Uwe Brandes (subject \"Teams kaputt\"):\nTeams ist schon wieder kaputt, ich höre niemanden und mich hört auch keiner - YouTube und Systemtöne gehen übrigens auch nicht, und ja, das Headset-Kabel ist am Stecker etwas eingerissen, aber das war vorher ja auch egal.\n",
+   "task": "The same person uses the reply button on the service desk notification about this earlier problem, but writes about a DIFFERENT, unrelated problem: \"SAP-Passwort gesperrt\". The earlier problem is not mentioned, or only in half a sentence. Body only.",
+   "needs_subject": false
+  },
+  {
+   "id": "M28",
+   "language": "English",
+   "sender": "Markus Feldhaus",
+   "context": "Earlier mail by Markus Feldhaus (subject \"Read access to Controlling folder\"):\nHi,\nI need read-only access to the Controlling folder on the shared drive (\\\\fs01\\Finance\\Controlling). No editing needed, I only need to look at the quarterly reports.\nThe Q4 review with the management board is at the end of January, and I need to start preparing well before then. Please sort this out in the next few days, I don't want to be chasing it after the holidays.\nThe Finance head has already approved this.\nMarkus Feldhaus\nHead of Fleet Management\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Teams-Kamera schwarz\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M30",
+   "language": "German",
+   "sender": "Ines Kaya",
+   "context": "Earlier mail by Frank wiegand <frank Wiegand (subject \"WG: Etikettendrucker Halle 1 – ALLE AUSGEFALLEN\"):\n---------- Weitergeleitete Nachricht ----------\nVon: Murat Yilmaz (Schichtleitung Versand)\nBetreff: Etikettendrucker\nFrank, seit 6:40 Uhr druckt kein einziger Etikettendrucker in der Versandhalle mehr. Im Lagersystem kommt nur „Druckauftrag konnte nicht übermittelt werden“. Drucker neu gestartet, bringt nichts. Die Paletten stapeln sich, die Fahrer warten schon.\n----------\nHallo Service Desk,\nbitte SOFORT jemanden schicken oder bei mir anrufen! Der komplette Versand am Standort steht, wir können keine einzige Sendung rausschicken. Um 10 Uhr kommen die nächsten Abholungen.\nIch bin unter Durchwahl -214 erreichbar.\nFrank Wiegand, Standortleitung\n",
+   "task": "A DIFFERENT employee, Ines Kaya, who does not know about the earlier mail, reports the same problem in their own words from their own point of view. New subject. No reference to the earlier mail.",
+   "needs_subject": true
+  },
+  {
+   "id": "M31",
+   "language": "German",
+   "sender": "Kevin Albers",
+   "context": "Earlier mail by Kevin Albers (subject \"outlook teams passwort\"):\nhi outlook und teams fragen dauernd nach meinem passwort ich geb es ein und dann kommt das fenster gleich wieder letzte woche kam so ne meldung dass mein passwort bald abläuft hab ich weggeklickt keine ahnung ob das was damit zu tun hat kann so grad keine mails lesen bitte melden kevin\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Teams-Kamera schwarz\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M32",
+   "language": "English",
+   "sender": "Dr Annette Pfisterer",
+   "context": "Earlier mail by Dr Annette Pfisterer (subject \"FW: Desk move – docking station\"):\nHi IT team,\nplease see below. Could you provide a docking station for my new desk (room 2.14) before the move next Monday? My laptop is a standard company laptop with USB-C. Thanks!\nJulia\n\n---------- Forwarded message ----------\nFrom: Peter Lindqvist\nSubject: Desk move\nHi Julia, just confirming you'll be moving to desk 2.14 on Monday. The monitors are already there, but there's no docking station, so please request one from IT.\nCheers, Peter\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M33",
+   "language": "German",
+   "sender": "Marco Steffens",
+   "context": "Earlier mail by Frank Oberdieck (subject \"WLAN im Besprechungsraum Elbe nicht verfügbar\"):\nHallo,\n\nim Besprechungsraum \"Elbe\" (1. OG) wird mir das Büro-WLAN auf meinem Laptop gar nicht angezeigt, nur das Gästenetz. Ich habe dort am kommenden Donnerstag die Quartalspräsentation vor der Geschäftsleitung und brauche Zugriff auf unsere Laufwerke.\nIch erwarte, dass das bis dahin erledigt ist. Bitte kurze Rückmeldung, wer sich darum kümmert.\n\nF. Oberdieck\nBereichsleiter Kontraktlogistik\n",
+   "task": "A DIFFERENT employee, Marco Steffens, who does not know about the earlier mail, reports the same problem in their own words from their own point of view. New subject. No reference to the earlier mail.",
+   "needs_subject": true
+  },
+  {
+   "id": "M34",
+   "language": "German",
+   "sender": "Nicole Behrens",
+   "context": "Earlier mail by Nicole Behrens (subject \"VPN zuhause extrem langsam\"):\nVPN von zuhause ist seit Tagen schneckenlangsam, Dateien öffnen dauert ewig – nervt, geht aber irgendwie.\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Excel stuerzt beim Speichern ab\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M35",
+   "language": "German",
+   "sender": "Sabine Kroger",
+   "context": "Earlier mail by Sabine Kroger (subject \"SAP im ganzen Lager Hannover nicht erreichbar - LKW stehen\"):\nHallo zusammen,\nich weiß gar nicht genau, wo ich anfangen soll, hier ist gerade richtig Chaos. Seit ca. 6:40 Uhr kommt hier im Lager Hannover niemand mehr ins SAP, weder im Büro noch an den Scannern in der Halle. Man bekommt entweder eine Zeitüberschreitung oder das Fenster bleibt einfach weiß hängen.\nWir haben schon alles Mögliche probiert: PCs neu gestartet, mit anderen Benutzern angemeldet, sogar den Rechner von der Schichtleitung genommen, überall das Gleiche. Internet und E-Mail gehen komischerweise ganz normal, ich konnte ja auch diese Mail schreiben.\nDas Problem ist, dass wir ohne SAP keine Lieferscheine und Ladelisten drucken können. Auf dem Hof stehen inzwischen acht LKW, die eigentlich schon um 7 Uhr raus sollten, und es kommen ständig neue dazu. Die Fahrer werden langsam ungeduldig, und zwei Touren haben feste Anlieferzeitfenster beim Kunden heute Vormittag.\nNebenbei ist auch noch die Heizung in der Halle ausgefallen, aber das ist ja eher ein Thema für die Haustechnik, nur damit Sie wissen, warum hier alle so gereizt sind.\nBitte melden Sie sich so schnell wie möglich, am besten telefonisch bei mir in der Schichtleitung. Wir brauchen dringend eine Lösung oder zumindest eine Info, wie lange das noch dauert.\nVielen Dank und viele Grüße\nSabine Kröger, Schichtleitung Lager Hannover\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M38",
+   "language": "German",
+   "sender": "Jana Witthoft",
+   "context": "Earlier mail by Jana Witthoft (subject \"WG: Tourenpläne KW 51\"):\n---------- Weitergeleitete Nachricht ----------\nVon: Thomas Riedel\nGesendet: Donnerstag, 10. Dezember 2026 09:40\nBetreff: Tourenpläne KW 51\nHallo Jana, kannst du die Tourenpläne für KW 51 bis heute Nachmittag im Ordner Disposition\\Touren ablegen? Danke, Thomas\n----------------------------------------------\nHallo zusammen,\nich komme seit heute nicht mehr auf den Ordner Disposition\\Touren, es kommt nur \"Zugriff verweigert\". Gestern ging das noch ganz normal.\nKönnt ihr bitte prüfen, was da los ist? Ich muss die Pläne heute noch ablegen.\nViele Grüße\nJana Witthöft\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Teams-Kamera schwarz\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M39",
+   "language": "German",
+   "sender": "Frank Osterhagen",
+   "context": "Earlier mail by Frank Osterhagen (subject \"Bitte um Zugang und Berechtigungen\"):\nSehr geehrte Kolleginnen und Kollegen,\n\nich habe zum 1. Dezember die Stellvertretung der Einkaufsleitung übernommen und benötige daher bitte den entsprechenden Zugang und die Berechtigungen.\nKonkret geht es darum, dass ich Bestellungen in SAP freigeben können muss, wenn Herr Albers abwesend ist. Derzeit kann ich Bestellungen zwar ansehen, die Freigabe ist für mich aber nicht möglich. Die Zustimmung von Herrn Albers kann ich gern nachreichen.\n\nVielen Dank im Voraus.\n\nMit freundlichen Grüßen\n\nFrank Osterhagen\nStellv. Leitung Einkauf\nTel.: intern 2290\nStandort: Hannover, Logistikzentrum Süd\n",
+   "task": "The same person uses the reply button on the service desk notification about this earlier problem, but writes about a DIFFERENT, unrelated problem: \"Drucker druckt nur leere Seiten\". The earlier problem is not mentioned, or only in half a sentence. Body only.",
+   "needs_subject": false
+  },
+  {
+   "id": "M40",
+   "language": "English",
+   "sender": "Lea Brandt",
+   "context": "Earlier mail by Oliver Brandstatter (subject \"Teams status permanently showing \"Away\"\"):\nDear Service Desk,\nSince this morning, my Microsoft Teams status has been stuck on \"Away\", even though I am actively working at my PC. Setting the status manually to \"Available\" only lasts for a few seconds before it switches back.\nAs I coordinate carrier escalations, colleagues and partners rely on my status to know whether they can reach me, and several have already assumed I was unavailable today. I have already signed out and restarted Teams, without success.\nI would appreciate it if you could look into this as soon as possible.\nBest regards,\nOliver Brandstätter\nTransport Coordinator\nPhone: +49 511 555 4402\nSite: Hannover\n",
+   "task": "A DIFFERENT employee, Lea Brandt, who does not know about the earlier mail, reports the same problem in their own words from their own point of view. New subject. No reference to the earlier mail.",
+   "needs_subject": true
+  },
+  {
+   "id": "M41",
+   "language": "English",
+   "sender": "Oliver Brandstatter",
+   "context": "Earlier mail by Oliver Brandstatter (subject \"Teams status permanently showing \"Away\"\"):\nDear Service Desk,\nSince this morning, my Microsoft Teams status has been stuck on \"Away\", even though I am actively working at my PC. Setting the status manually to \"Available\" only lasts for a few seconds before it switches back.\nAs I coordinate carrier escalations, colleagues and partners rely on my status to know whether they can reach me, and several have already assumed I was unavailable today. I have already signed out and restarted Teams, without success.\nI would appreciate it if you could look into this as soon as possible.\nBest regards,\nOliver Brandstätter\nTransport Coordinator\nPhone: +49 511 555 4402\nSite: Hannover\n",
+   "task": "The same person uses the reply button on the service desk notification about this earlier problem, but writes about a DIFFERENT, unrelated problem: \"Softwarewunsch Visio\". The earlier problem is not mentioned, or only in half a sentence. Body only.",
+   "needs_subject": false
+  },
+  {
+   "id": "M43",
+   "language": "German",
+   "sender": "Uwe Brandes",
+   "context": "Earlier mail by Uwe Brandes (subject \"Teams kaputt\"):\nTeams ist schon wieder kaputt, ich höre niemanden und mich hört auch keiner - YouTube und Systemtöne gehen übrigens auch nicht, und ja, das Headset-Kabel ist am Stecker etwas eingerissen, aber das war vorher ja auch egal.\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Laptop-Akku haelt nicht\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M44",
+   "language": "German",
+   "sender": "Uwe Brandes",
+   "context": "Earlier mail by Uwe Brandes (subject \"Teams kaputt\"):\nTeams ist schon wieder kaputt, ich höre niemanden und mich hört auch keiner - YouTube und Systemtöne gehen übrigens auch nicht, und ja, das Headset-Kabel ist am Stecker etwas eingerissen, aber das war vorher ja auch egal.\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M45",
+   "language": "German",
+   "sender": "Dragan Petrovic",
+   "context": "Earlier mail by Dragan Petrovic (subject \"Laptop sehr langsam\"):\nHallo,\n\nmein Laptop ist seit paar Tage sehr langsam. Wenn ich Excel und Browser offen habe, alles hängt. Der Lüfter ist immer sehr laut, auch wenn ich nix mache. Ich habe schon neu gestartet aber ist gleich. Ich kann noch arbeiten aber es dauert sehr lange. Können Sie bitte schauen?\n\nDanke\nDragan Petrović, Lager Halle 3\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M46",
+   "language": "German",
+   "sender": "Frank Osterhagen",
+   "context": "Earlier mail by Frank Osterhagen (subject \"Bitte um Zugang und Berechtigungen\"):\nSehr geehrte Kolleginnen und Kollegen,\n\nich habe zum 1. Dezember die Stellvertretung der Einkaufsleitung übernommen und benötige daher bitte den entsprechenden Zugang und die Berechtigungen.\nKonkret geht es darum, dass ich Bestellungen in SAP freigeben können muss, wenn Herr Albers abwesend ist. Derzeit kann ich Bestellungen zwar ansehen, die Freigabe ist für mich aber nicht möglich. Die Zustimmung von Herrn Albers kann ich gern nachreichen.\n\nVielen Dank im Voraus.\n\nMit freundlichen Grüßen\n\nFrank Osterhagen\nStellv. Leitung Einkauf\nTel.: intern 2290\nStandort: Hannover, Logistikzentrum Süd\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M47",
+   "language": "German",
+   "sender": "Kevin Lubbers",
+   "context": "Earlier mail by Kevin Lubbers (subject \"Laptop und Handy für neue Mitarbeiter\"):\nHallo IT,\nnächste Monat, am 4. Januar, kommt neue Kollege in mein Team. Er heißt Tomasz Wiecek und er arbeitet in Lager-Planung.\nEr braucht ein Laptop und ein Handy für Arbeit. Kann sie das vorbereiten bis die Tag?\nBitte sagen mir, was ich noch muss machen oder welche Formular brauchen.\nDanke schön\nDragan Petrović\nSchichtleiter Lager Hannover\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M49",
+   "language": "German",
+   "sender": "Patrick Olsen",
+   "context": "Earlier mail by Sabine Kortmann (subject \"Tischtelefon zeigt keine Leitung an\"):\nSehr geehrte Damen und Herren,\n\nseit heute Morgen zeigt mein Tischtelefon im Display nur noch „Keine Leitung“ an. Ich kann weder telefonieren noch Anrufe annehmen. Die Kabel habe ich geprüft, sie stecken fest.\nZur Not kann ich mein Mobiltelefon nutzen, ich wäre Ihnen aber dankbar, wenn sich heute noch jemand darum kümmern könnte.\n\nMit freundlichen Grüßen\nSabine Kortmann\nSachbearbeiterin Disposition\nTel. intern: Durchwahl 4127\nStandort Lager Nord, Büro 2.14\n",
+   "task": "A DIFFERENT employee, Patrick Olsen, who does not know about the earlier mail, reports the same problem in their own words from their own point of view. New subject. No reference to the earlier mail.",
+   "needs_subject": true
+  },
+  {
+   "id": "M50",
+   "language": "German",
+   "sender": "Annegret Wiesenthal",
+   "context": "Earlier mail by Annegret Wiesenthal (subject \"Laptop für neue Kollegin\"):\nHallo zusammen,\n\nalso, mein Laptop ist ja auch schon ziemlich langsam, das hab ich vor Wochen mal erwähnt, aber darum geht es eigentlich gar nicht, der funktioniert ja, man muss nur Geduld haben. Ich hab schon die Hälfte der Programme im Autostart rausgenommen, wie mir das mal jemand gezeigt hat.\nEigentlich schreibe ich wegen Frau Sommerfeld, die fängt am 4. Januar bei uns in der Zollabwicklung an und braucht ein eigenes Gerät. Ich hatte überlegt, ob sie meinen alten bekommt, aber dann hätte ich ja keinen, haha.\nAlso bitte einen neuen Laptop mit Dockingstation und Headset für sie bestellen, gern mit dem gleichen Standard-Setup wie bei uns im Team.\nWir ziehen übrigens im Januar noch in den zweiten Stock um, aber das wisst ihr vermutlich schon.\n\nViele Grüße\nAnnegret Wiesenthal\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M51",
+   "language": "German",
+   "sender": "Jana Oltmanns",
+   "context": "Earlier mail by Jana Oltmanns (subject \"WG: Ergonomische Tastatur und Maus\"):\nHallo IT-Team,\nwie unten von unserer Betriebsärztin empfohlen, möchte ich eine ergonomische Tastatur und eine vertikale Maus beantragen. Mein Handgelenk macht seit einigen Wochen Probleme. Mein Teamleiter ist informiert und einverstanden.\nVielen Dank!\nJana Oltmanns\n\n---------- Weitergeleitete Nachricht ----------\nVon: Dr. Corinna Weidemann (Betriebsärztlicher Dienst)\nBetreff: Ihr Termin vom 03.12.\nLiebe Frau Oltmanns, wie besprochen empfehle ich Ihnen zur Entlastung des rechten Handgelenks eine ergonomische Tastatur und eine vertikale Maus. Bitte wenden Sie sich dafür an die IT. Viele Grüße, C. Weidemann\n",
+   "task": "The same person writes a NEW mail (not a reply, own new subject) about this earlier problem, referring to it only in words (for example 'the problem from yesterday'), with a status update or extra detail. No ticket number.",
+   "needs_subject": true
+  },
+  {
+   "id": "M52",
+   "language": "English",
+   "sender": "Markus Feldhaus",
+   "context": "Earlier mail by Markus Feldhaus (subject \"Read access to Controlling folder\"):\nHi,\nI need read-only access to the Controlling folder on the shared drive (\\\\fs01\\Finance\\Controlling). No editing needed, I only need to look at the quarterly reports.\nThe Q4 review with the management board is at the end of January, and I need to start preparing well before then. Please sort this out in the next few days, I don't want to be chasing it after the holidays.\nThe Finance head has already approved this.\nMarkus Feldhaus\nHead of Fleet Management\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M53",
+   "language": "German",
+   "sender": "Jens Hollmann",
+   "context": "Earlier mail by Jens Hollmann (subject \"Laptop-Akku aufgebläht\"):\nDer Akku von meinem Laptop ist aufgebläht, das Touchpad drückt sich schon nach oben und er lädt auch nicht mehr. Brauche heute noch Ersatz, so kann ich nicht arbeiten.\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M55",
+   "language": "German",
+   "sender": "Kevin Albers",
+   "context": "Earlier mail by Kevin Albers (subject \"outlook teams passwort\"):\nhi outlook und teams fragen dauernd nach meinem passwort ich geb es ein und dann kommt das fenster gleich wieder letzte woche kam so ne meldung dass mein passwort bald abläuft hab ich weggeklickt keine ahnung ob das was damit zu tun hat kann so grad keine mails lesen bitte melden kevin\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  },
+  {
+   "id": "M56",
+   "language": "English",
+   "sender": "Henrik Albers",
+   "context": "Earlier mail by Henrik Albers (subject \"URGENT: Complete network outage at Bremen site\"):\nDear Service Desk team,\nAs of approximately 07:40 this morning, the entire Bremen site has lost its network connection. No PC in the office or the warehouse can reach the network, and all handheld scanners show \"no connection\", so we cannot book any inbound or outbound goods.\nThe trucks for the morning tours are waiting at the gates, and loading is at a standstill for all shifts. Rebooting switches in our server room did not help.\nI would be very grateful if you could look into this immediately. I am reachable by mobile at any time.\nKind regards,\nHenrik Albers\nSite Manager, Bremen\nPhone: +49 421 555 0100 (mobile: +49 151 555 0199)\nSite: Bremen, Hafenstraße distribution centre\n",
+   "task": "The same person writes a new mail with a new subject about a new, unrelated request: \"Laptop-Akku haelt nicht\". Do not mention the earlier problem.",
+   "needs_subject": true
+  },
+  {
+   "id": "M57",
+   "language": "German",
+   "sender": "Annegret Wiesenthal",
+   "context": "Earlier mail by Annegret Wiesenthal (subject \"Laptop für neue Kollegin\"):\nHallo zusammen,\n\nalso, mein Laptop ist ja auch schon ziemlich langsam, das hab ich vor Wochen mal erwähnt, aber darum geht es eigentlich gar nicht, der funktioniert ja, man muss nur Geduld haben. Ich hab schon die Hälfte der Programme im Autostart rausgenommen, wie mir das mal jemand gezeigt hat.\nEigentlich schreibe ich wegen Frau Sommerfeld, die fängt am 4. Januar bei uns in der Zollabwicklung an und braucht ein eigenes Gerät. Ich hatte überlegt, ob sie meinen alten bekommt, aber dann hätte ich ja keinen, haha.\nAlso bitte einen neuen Laptop mit Dockingstation und Headset für sie bestellen, gern mit dem gleichen Standard-Setup wie bei uns im Team.\nWir ziehen übrigens im Januar noch in den zweiten Stock um, aber das wisst ihr vermutlich schon.\n\nViele Grüße\nAnnegret Wiesenthal\n",
+   "task": "The same person uses the reply button on the service desk notification about this earlier problem, but writes about a DIFFERENT, unrelated problem: \"Teams-Kamera schwarz\". The earlier problem is not mentioned, or only in half a sentence. Body only.",
+   "needs_subject": false
+  },
+  {
+   "id": "M58",
+   "language": "English",
+   "sender": "Henrike Albers",
+   "context": "Earlier mail by Henrike Albers (subject \"Mailbox full - team cannot send customer quotes\"):\nHello,\nour shared mailbox for customer quotes keeps showing \"mailbox almost full\" and since this morning my team can no longer send from it. We have the quarterly tender submissions due by Friday 12:00 and I cannot have my four people sitting there unable to send offers.\nPlease increase the quota or tell us what to archive, today. I expect a response within the next couple of hours.\nRegards,\nHenrike Albers\nHead of Sales Support\n",
+   "task": "The same person replies to the service desk about this earlier problem: a status update or missing detail (still broken, new error text, it works again, a question when someone comes). Body only, the subject is set separately.",
+   "needs_subject": false
+  }
+ ],
+ "answer": {
+  "mails": [
+   {
+    "id": "M01",
+    "subject": "Nochmal wegen der Tastatur",
+    "body": "Hallo,\n\nkurzer Nachtrag zu meiner Kaffee-Tastatur von gestern: Ich hab mir jetzt erstmal die Tastatur aus dem Besprechungsraum ausgeliehen, die muss da aber spätestens morgen früh wieder hin. Bei der alten hängt inzwischen übrigens auch die Shift-Taste, die ist also endgültig hin.\n\nKann mir jemand sagen, ob und wann ich eine neue bekomme? Ich würde sie auch selbst abholen, wenn das schneller geht.\n\nTobias"
+   },
+   {
+    "id": "M02",
+    "subject": "Softwarecenter - jetzt auch bei anderen Programmen",
+    "body": "Moin,\n\nzu dem Softwarecenter-Thema mit 7-Zip: Ich hab den Rechner inzwischen zweimal neu gestartet und es nochmal probiert, gleiche Meldung 0x87D00607. Jetzt kommt der Fehler auch bei Notepad++, das ging vorher noch.\n\nScheint also eher ein generelles Problem bei mir zu sein und nicht an 7-Zip zu liegen. Immer noch nicht dringend, aber vielleicht hilft die Info.\n\nMarkus"
+   },
+   {
+    "id": "M04",
+    "subject": "Laptop-Akku hält nicht mehr",
+    "body": "Hallo,\n\nder Akku meines Laptops hält inzwischen nur noch knapp eine Stunde, obwohl das Gerät voll geladen ist. Vor ein paar Monaten waren es noch locker fünf bis sechs Stunden.\n\nIch bin viel in Besprechungen und bei Kunden unterwegs und kann nicht ständig nach einer Steckdose suchen. Bitte prüfen Sie, ob der Akku getauscht werden kann oder ein Ersatzgerät nötig ist, und teilen Sie mir mit, bis wann das erledigt ist. Ich bin diese und nächste Woche überwiegend im Haus.\n\nF. Oberdieck\nBereichsleiter Kontraktlogistik"
+   },
+   {
+    "id": "M05",
+    "subject": "Wi-Fi keeps dropping in the warehouse",
+    "body": "Dear Service Desk,\n\nWhenever I go over to the warehouse in Hannover to sort things out with the loading team, my laptop keeps losing the Wi-Fi connection. It connects, works for a minute or two, then drops and reconnects. This happens mainly around loading gates 4 to 7; in the office area everything is fine.\n\nThis is a problem because I often need to check carrier bookings directly at the gate, and every time the connection drops I have to log in to the transport system again.\n\nCould someone check the coverage in that area? I am happy to walk through the warehouse with a technician and show where it happens.\n\nBest regards,\nOliver"
+   },
+   {
+    "id": "M06",
+    "subject": "",
+    "body": "Immer noch nichts. Jetzt kommt bei allen \"Authentifizierung fehlgeschlagen\" statt nur Verbindung nicht möglich. Zwei Kollegen hängen jetzt per Kabel am Drucker-Switch, damit wenigstens die dringendsten Touren rausgehen, aber das ist keine Lösung. Wann kommt jemand?\n\nMelanie"
+   },
+   {
+    "id": "M07",
+    "subject": "Bremen: no network at all in the warehouse",
+    "body": "Hi,\n\nI'm writing this from my phone because nothing else works here. Since about 7:45 none of the scanners in inbound are connecting, they all just say \"no connection\". I went to the office to book the deliveries on the PC instead, but the PCs have no network either, no SAP, no shared drives, nothing.\n\nWe have three trucks waiting at the inbound ramps and we can't book a single pallet. The outbound team next to us has the same problem.\n\nCan someone please call me back as soon as possible? I'm on my mobile.\n\nThanks,\nJana Moeller\nInbound, Bremen"
+   },
+   {
+    "id": "M08",
+    "subject": "",
+    "body": "hallo nochmal hab jetzt 12 zeichen genommen dann gings erst nicht weil da kam dieses kennwort wurde bereits verwendet also wars wohl das mit der andren zahl hinten. jetzt hab ich ein ganz neues und das hat geklappt also könnt ihr zumachen danke kevin"
+   },
+   {
+    "id": "M09",
+    "subject": "",
+    "body": "hallo nochmal\nhab vergessen zu schreiben die fängt doch erst am 4 jan an weil der 1 ja feiertag ist\nplatz ist der neben herrn kowalski, der freie am fenster\nbitte das kabellose headset wie die andren nicht das mit kabel\ndanke kevin\n\nvon meinem handy gesendet"
+   },
+   {
+    "id": "M10",
+    "subject": "Emails – some still missing from morning",
+    "body": "Hello IT,\nabout the email problem from yesterday: since afternoon the emails are coming again, thank you. But we see some emails from customers from morning between 9 and ca. 12 are still not here. Two customers send us the order again, they say they send already in the morning. Can you check if these emails are lost or they come later? We need to know if we must ask all customers to send again.\nThanks\nAndrzej"
+   },
+   {
+    "id": "M11",
+    "subject": "",
+    "body": "Es ist leider immer noch nicht besser. Ich habe Outlook inzwischen komplett neu gestartet und auch den Rechner, die Passwortabfrage kommt trotzdem weiterhin alle paar Minuten. Das Angebot habe ich jetzt über die Webversion verschickt, das ging problemlos.\nIch bin heute bis 17 Uhr am Platz, bitte rufen Sie mich an."
+   },
+   {
+    "id": "M13",
+    "subject": "Ordner Disposition\\Touren – immer noch kein Zugriff",
+    "body": "Hallo zusammen,\n\nich wollte mich nochmal melden wegen dem Ordner Disposition\\Touren, auf den ich seit gestern nicht mehr komme. Heute Morgen ist es immer noch \"Zugriff verweigert\". Thomas Riedel kommt ganz normal drauf, bei ihm geht alles, es scheint also nur mich zu betreffen.\n\nDie Pläne für KW 51 habe ich erstmal auf meinem Desktop gespeichert und Thomas per Mail geschickt, damit er weiterarbeiten kann. Auf Dauer brauche ich den Zugriff aber wieder, ich lege da täglich was ab.\n\nViele Grüße\nJana"
+   },
+   {
+    "id": "M14",
+    "subject": "",
+    "body": "Kleines Update: Die Dose ganz links (Platz von Frau Kühn) geht seit heute früh wieder, die anderen drei nach wie vor nicht. Hat da jemand was gemacht? Ansonsten bleibt's dabei, irgendwann diese Woche reicht."
+   },
+   {
+    "id": "M15",
+    "subject": "",
+    "body": "Guten Tag,\n\nich habe noch andere Frage, nicht wegen SAP. In Outlook meine Signatur ist weg. Früher unter jeder E-Mail war mein Name, Abteilung und Telefon, jetzt ist nichts mehr. Ich weiß nicht, wo ich das wieder einstellen kann. Können Sie mir bitte sagen, wie das geht, oder das machen?\n\nMit freundlichen Grüßen\nAnnegret"
+   },
+   {
+    "id": "M17",
+    "subject": "",
+    "body": "hallo\nandere sache, nicht wegen dem headset\nmein laptop akku hält nicht mehr, nach ner stunde ist der leer obwohl der voll war\nim callcenter hab ich kein problem da ist strom aber in besprechungen geht der immer aus\nkönnt ihr den mal tauschen\ndanke kevin\n\nvon meinem handy gesendet"
+   },
+   {
+    "id": "M18",
+    "subject": "VL01N: Lieferung lässt sich nicht sichern",
+    "body": "Hallo,\n\nich versuche seit heute Vormittag, Auslieferungen in VL01N anzulegen. Ich gebe alles ein wie immer, aber beim Sichern kommt eine Fehlermeldung und die Lieferung ist danach einfach nicht da. Ich habe es mit drei verschiedenen Aufträgen probiert, immer dasselbe. Abmelden und neu anmelden in SAP hat nichts gebracht.\n\nAnzeigen von alten Lieferungen geht ganz normal.\n\nIch habe heute noch einige Sendungen für die Nachmittagsabholung, könnt ihr euch das bitte zeitnah anschauen?\n\nDanke und Gruß\nTobias Renner\nVersand"
+   },
+   {
+    "id": "M21",
+    "subject": "Diensthandy für neuen Mitarbeiter",
+    "body": "Sehr geehrte Damen und Herren,\n\nzum 11. Januar beginnt Herr Jonas Kreutzfeld als Sachbearbeiter in unserem Team Versandabwicklung. Für seine Tätigkeit benötigt er ein Diensthandy mit dem üblichen Standard-Setup (Outlook, Teams, Authenticator) sowie eine Rufnummer.\n\nIch wäre Ihnen dankbar, wenn das Gerät bis zu seinem ersten Arbeitstag bereitstehen könnte. Falls hierfür ein Formular oder eine Freigabe erforderlich ist, lassen Sie mich das bitte wissen.\n\nMit freundlichen Grüßen\nAnnette"
+   },
+   {
+    "id": "M22",
+    "subject": "VPN jetzt mit Abbrüchen",
+    "body": "Das langsame VPN von zuhause ist inzwischen nicht nur langsam, seit heute fliege ich auch alle 20-30 Minuten komplett raus. Im Büro ist alles normal schnell, mein Internet zuhause hab ich getestet, da sind 100 Mbit. Jetzt nervt es dann doch richtig.\n\nNicole"
+   },
+   {
+    "id": "M23",
+    "subject": "",
+    "body": "Guten Tag,\n\nes geht immer noch nicht, gleiche Meldung \"Sie haben keine Berechtigung für Transaktion VL02N\". Meine Kollegin neben mir kann VL02N machen, nur ich nicht. Ich habe drei Lieferungen, die müssen heute noch geändert werden. Bitte können Sie heute schauen?\n\nDanke\nAnnegret"
+   },
+   {
+    "id": "M24",
+    "subject": "Outlook-Signatur anpassen",
+    "body": "Guten Tag,\n\nich möchte meine Outlook-Signatur anpassen, finde aber nur eine Signatur, die sich nicht bearbeiten lässt. Die Felder Funktion und Telefon sind ausgegraut. Wird die Signatur zentral gesteuert? Falls ja, bitte ich darum, meine Funktion auf \"Stellv. Leitung Einkauf\" sowie die Durchwahl 2290 zu aktualisieren.\n\nVielen Dank und freundliche Grüße\nFrank Osterhagen"
+   },
+   {
+    "id": "M26",
+    "subject": "",
+    "body": "Sehr geehrte Damen und Herren,\n\nkurze Rückmeldung zum aktuellen Stand: Seit ca. 10:15 Uhr können sich einige Kolleginnen und Kollegen wieder verbinden, nach meinen Rückmeldungen etwa ein Drittel, überwiegend aus Region Nord. Alle anderen erhalten weiterhin \"Verbindung zum Gateway fehlgeschlagen\".\n\nKönnen Sie mir sagen, ob an dem Problem gearbeitet wird und wann der Rest des Außendienstes wieder arbeitsfähig ist? Ich muss das an die Kolleginnen und Kollegen weitergeben.\n\nMit freundlichen Grüßen\nChristine Haberland"
+   },
+   {
+    "id": "M27",
+    "subject": "",
+    "body": "Jetzt auch noch SAP. Hab mich zweimal vertippt, jetzt ist mein Benutzer gesperrt und ich komm nicht mehr rein. Bitte entsperren, ich muss heute noch Rechnungen buchen.\n\nUwe"
+   },
+   {
+    "id": "M28",
+    "subject": "Teams camera shows black image",
+    "body": "Hi,\n\nmy camera in Teams only shows a black picture. Colleagues see nothing, and in the preview it's black too. The little light next to the camera does come on. It worked fine last week.\n\nI've restarted the laptop and checked the device settings in Teams, the right camera is selected.\n\nI have a call with an external leasing partner on Monday morning and would like to have video working by then.\n\nMarkus"
+   },
+   {
+    "id": "M30",
+    "subject": "Etikettendrucker in der Versandhalle drucken nicht",
+    "body": "Hallo,\n\nan meinem Packplatz in der Versandhalle druckt der Etikettendrucker seit Schichtbeginn nichts mehr. Im Lagersystem kommt \"Druckauftrag konnte nicht übermittelt werden\". Ich bin zum Nachbarplatz gegangen, da ist es genauso, und die Kollegen am anderen Ende der Halle haben das gleiche Problem.\n\nOhne Etiketten können wir die Paletten nicht fertig machen, die stehen jetzt alle rum. Bitte schnell helfen!\n\nInes Kaya\nVersand Halle 1"
+   },
+   {
+    "id": "M31",
+    "subject": "teams kamera schwarz",
+    "body": "hi bei teams ist meine kamera nur schwarz die andren sehen mich nicht und ich mich auch nicht in der vorschau. bei der windows kamera app gehts komischerweise. hab morgen um 10 ein meeting wär gut wenn das bis dahin geht danke kevin"
+   },
+   {
+    "id": "M32",
+    "subject": "",
+    "body": "Hi,\n\njust a quick follow-up: do you know yet if the docking station will be ready for Monday? The monitors at desk 2.14 are two Dell screens with DisplayPort, in case that matters for the model. If it can't be done by Monday, could I take a temporary one from the IT stock for the first few days?\n\nThanks!"
+   },
+   {
+    "id": "M33",
+    "subject": "Besprechungsraum Elbe: kein Firmen-WLAN",
+    "body": "Hallo,\n\nich hatte heute ein Meeting im Raum \"Elbe\" im 1. OG und wollte meine Präsentation vom Laufwerk öffnen. Auf meinem Laptop taucht dort aber nur das Gästenetz auf, das normale Firmen-WLAN wird gar nicht angezeigt. Ein Kollege hatte das gleiche Problem. Auf dem Flur davor geht es wieder.\n\nIch hab dann über mein Handy getethert, das war aber eher eine Notlösung. Könntet ihr euch das mal anschauen?\n\nGruß\nMarco"
+   },
+   {
+    "id": "M34",
+    "subject": "Excel stürzt beim Speichern ab",
+    "body": "Hallo,\n\nExcel stürzt bei mir seit heute jedes Mal ab, wenn ich eine Datei auf dem Netzlaufwerk speichern will. Es friert kurz ein, dann ist es weg. Die Änderungen sind dann natürlich auch weg. Lokal auf dem Desktop speichern geht.\n\nBitte mal anschauen, ich hab heute schon zweimal alles neu gemacht.\n\nNicole"
+   },
+   {
+    "id": "M35",
+    "subject": "",
+    "body": "Hallo nochmal,\n\nkurzes Update: Seit ca. 8:15 Uhr geht SAP im Büro wieder, wir konnten die ersten Lieferscheine drucken und vier LKW sind raus. Die Scanner in der Halle hängen aber immer noch mit weißem Bildschirm bzw. Zeitüberschreitung, das heißt wir können nichts verbuchen und kommissionieren gerade nur mit Papierlisten.\n\nKönnt ihr sagen, ob das mit den Scannern dasselbe Problem ist und wann das wieder läuft? Ich bin weiterhin in der Schichtleitung erreichbar.\n\nSabine"
+   },
+   {
+    "id": "M38",
+    "subject": "Kamera in Teams bleibt schwarz",
+    "body": "Hallo zusammen,\n\nseit heute Morgen ist meine Kamera in Teams nur noch schwarz, sowohl in der Vorschau als auch im Meeting. Die anderen sehen nur meine Initialen bzw. ein schwarzes Bild. Ich habe Teams schon neu gestartet und in den Einstellungen geschaut, die Kamera wird dort angezeigt.\n\nIch habe heute Nachmittag eine Abstimmung mit einem Spediteur, wo Video ganz gut wäre. Könnt ihr bitte mal schauen?\n\nViele Grüße\nJana"
+   },
+   {
+    "id": "M39",
+    "subject": "",
+    "body": "Guten Tag,\n\nunabhängig von meiner Berechtigungsanfrage noch ein anderes Thema: Der Drucker bei uns im Einkauf (2. OG, neben der Teeküche) druckt seit gestern nur noch leere Seiten. Der Auftrag kommt an, das Papier wird eingezogen, aber es ist nichts drauf. Toner zeigt laut Display noch 40 Prozent an.\n\nKönnen Sie bitte jemanden vorbeischicken?\n\nMit freundlichen Grüßen\nFrank Osterhagen"
+   },
+   {
+    "id": "M40",
+    "subject": "Teams keeps setting me to \"Away\"",
+    "body": "Hi,\n\nsince this morning Teams keeps showing me as \"Away\" although I'm sitting at my desk and working the whole time. When I set myself to \"Available\" it switches back after a few seconds. A colleague just called me on my mobile because she thought I wasn't in.\n\nCould you have a look? Thanks!\n\nLea"
+   },
+   {
+    "id": "M41",
+    "subject": "",
+    "body": "Hello,\n\ndifferent topic: I would like to request Microsoft Visio. I need it to create process diagrams for our carrier escalation workflow, which we are documenting for the new year. I couldn't find it in the Software Center. Does this need approval from my manager? If so, please let me know who to send it to.\n\nBest regards,\nOliver"
+   },
+   {
+    "id": "M43",
+    "subject": "Laptop-Akku hält nicht",
+    "body": "Der Akku von meinem Laptop ist nach einer Stunde leer, früher hat der den halben Tag gehalten. Bitte Akku tauschen oder neues Gerät, so ist das Ding ohne Kabel nutzlos.\n\nUwe"
+   },
+   {
+    "id": "M44",
+    "subject": "",
+    "body": "Hab mir mal das Headset von einem Kollegen geliehen, damit geht alles. Lag also wohl doch am Kabel. Dann brauch ich halt ein neues Headset. Wann kann ich das abholen?"
+   },
+   {
+    "id": "M45",
+    "subject": "",
+    "body": "Hallo,\n\nheute ist noch schlimmer. Laptop ist sehr heiß geworden unten und dann einfach aus gegangen, zwei Mal heute. Ich habe nicht gespeichert und Arbeit war weg. Lüfter ist immer noch laut. Kann jemand bitte kommen oder soll ich Laptop bringen?\n\nDanke\nDragan"
+   },
+   {
+    "id": "M46",
+    "subject": "",
+    "body": "Guten Tag,\n\nanbei wie angekündigt die Zustimmung von Herrn Albers, er hat sie mir heute per Mail bestätigt. Ergänzend: Herr Albers ist ab dem 28. Dezember bis einschließlich 8. Januar im Urlaub. Es wäre daher sehr hilfreich, wenn die Freigabeberechtigung bis dahin eingerichtet ist, da in dieser Zeit noch mehrere Jahresendbestellungen freigegeben werden müssen.\n\nMit freundlichen Grüßen\nFrank Osterhagen"
+   },
+   {
+    "id": "M47",
+    "subject": "Neue Kollege Tomasz Wiecek – noch SAP",
+    "body": "Hallo IT,\nwegen neue Kollege Tomasz Wiecek, er kommt am 4. Januar, ich habe schon geschrieben für Laptop und Handy. Jetzt mein Chef sagt, er braucht auch SAP Zugang, gleiche wie ich habe in Lager-Planung. Kann man das auch machen zusammen?\nUnd wo kann ich Laptop abholen, oder bringen Sie in Lager?\nDanke\nKevin"
+   },
+   {
+    "id": "M49",
+    "subject": "Telefon: \"Keine Leitung\"",
+    "body": "Hallo,\n\nmein Telefon am Platz zeigt seit heute früh nur \"Keine Leitung\" an. Ich kann nicht raus telefonieren und Anrufe kommen auch nicht an, Kunden haben mich schon auf dem Handy angerufen und gefragt, ob ich krank bin. Ich habe das Telefon einmal ab- und wieder angesteckt, hat nichts gebracht.\n\nBitte schaut euch das an, ich bin in der Disposition im Lager Nord.\n\nPatrick Olsen"
+   },
+   {
+    "id": "M50",
+    "subject": "",
+    "body": "Hallo nochmal,\n\nmir ist noch eingefallen, dass Frau Sommerfeld auch zwei Monitore braucht, so wie wir alle hier, sonst kann man mit dem Zollprogramm und Excel nebeneinander gar nicht vernünftig arbeiten. Ihr Platz wird übrigens im neuen Büro im zweiten Stock sein, Raum 2.07, falls ihr das gleich dort hinstellen wollt, ab dem 4. sind wir aber vermutlich noch unten, der Umzug ist erst Mitte Januar. Ist ein bisschen kompliziert, ich weiß.\n\nKönnt ihr mir kurz sagen, ob das bis zum 4. klappt?\n\nViele Grüße\nAnnegret"
+   },
+   {
+    "id": "M51",
+    "subject": "Ergonomische Tastatur – Nachtrag",
+    "body": "Hallo IT-Team,\n\nzu meinem Antrag auf ergonomische Tastatur und vertikale Maus noch ein Nachtrag: Die Betriebsärztin hat mir heute noch gesagt, dass die Maus möglichst kabellos sein sollte, damit ich sie frei positionieren kann. Eine Kollegin aus der Buchhaltung hat so ein Set schon und ist sehr zufrieden, falls das hilft.\n\nIch arbeite übrigens an Platz 1.22 im Kundenservice.\n\nVielen Dank!\nJana"
+   },
+   {
+    "id": "M52",
+    "subject": "",
+    "body": "Hi,\n\njust checking in. I still get \"Access denied\" when I try to open \\\\fs01\\Finance\\Controlling, tried again this morning after a restart. If you need the approval from the Finance head in writing, let me know and I'll have it forwarded today. I'd really like this sorted before the holidays.\n\nMarkus"
+   },
+   {
+    "id": "M53",
+    "subject": "",
+    "body": "Noch keiner gemeldet. Der Laptop ist jetzt aus und bleibt aus, ich trau mich nicht mehr den anzumachen, das Gehäuse ist schon auseinandergedrückt. Wo kann ich ein Ersatzgerät abholen? Ich komme auch sofort rüber.\n\nJens"
+   },
+   {
+    "id": "M55",
+    "subject": "",
+    "body": "hi hab jetzt mein passwort über das portal geändert, am pc gehts jetzt wieder outlook und teams fragen nicht mehr. aber auf dem handy fragt outlook immer noch und nimmt das neue passwort nicht an. muss ich da was löschen oder so kevin"
+   },
+   {
+    "id": "M56",
+    "subject": "Laptop battery not lasting",
+    "body": "Dear Service Desk team,\n\nThe battery of my laptop has become very weak. After a full charge, it now lasts only about 45 minutes before it shuts down, often without any warning. As I spend a lot of time walking between the warehouse and the office, I rely on working without a power cable.\n\nCould you please check whether the battery can be replaced, or arrange a replacement device? I am on site in Bremen every day this week.\n\nKind regards,\nHenrik"
+   },
+   {
+    "id": "M57",
+    "subject": "",
+    "body": "Hallo zusammen,\n\nich nutz das jetzt mal hier, ist aber was ganz anderes: Meine Kamera in Teams ist seit gestern schwarz. Ich seh mich nicht, die anderen sehen mich nicht, das Lämpchen geht aber an. Ich hab schon den kleinen Schieber oben am Laptop kontrolliert, wie mir das letztes Mal jemand gesagt hat, der ist offen. Vielleicht liegt's ja auch daran, dass der Laptop so alt ist, haha.\n\nIst nicht superdringend, aber in unseren Teamrunden wäre es schon schön, wenn man mich mal wieder sieht.\n\nViele Grüße\nAnnegret"
+   },
+   {
+    "id": "M58",
+    "subject": "",
+    "body": "Hello,\n\nupdate: we archived everything older than 2024 ourselves, and since about 11:00 sending works again. However, the \"mailbox almost full\" warning is still showing, and with the tender submissions this week we will fill it up again quickly. I still need the quota increased permanently, not a workaround. Please confirm by end of day whether that will be done.\n\nRegards,\nHenrike"
+   }
+  ]
+ }
+}

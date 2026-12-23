@@ -1,0 +1,18 @@
+{
+ "case": "O01",
+ "cost_usd": 0.008368,
+ "duration_ms": 1694,
+ "effort": null,
+ "key": "54f58c0d4066ff08",
+ "model": "claude-sonnet-5-6",
+ "output": {
+  "confidence": "high",
+  "decision": "new",
+  "reason": "A user reports a coffee-damaged keyboard and requests a replacement, and there are no candidate tickets.",
+  "ticket": 0
+ },
+ "prompt": "<candidates>\n\n</candidates>\n\n<thread_hint>none</thread_hint>\n\n<mail>\nFrom: Tobias Wendlandt <tobias.wendlandt@nordkurs-logistik.example>\nSubject: Tastatur kaputt\n\nKaffee über die Tastatur gekippt, jetzt gehen E, R und die Leertaste nicht mehr. Bitte schnell Ersatz, so kann ich nicht arbeiten.\n</mail>",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ]
+}

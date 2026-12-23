@@ -1,0 +1,18 @@
+{
+ "case": "O02",
+ "cost_usd": 0.0054512,
+ "duration_ms": 1699,
+ "effort": null,
+ "key": "a03fc2f23898afa5",
+ "model": "claude-sonnet-5-6",
+ "output": {
+  "confidence": "high",
+  "decision": "new",
+  "reason": "Kevin reports repeated password prompts in Outlook and Teams, which the only candidate (a broken keyboard from another user) does not cover.",
+  "ticket": 0
+ },
+ "prompt": "<candidates>\n#1 from tobias.wendlandt@nordkurs-logistik.example: Tastatur kaputt\n  Kaffee über die Tastatur gekippt, jetzt gehen E, R und die Leertaste nicht mehr. Bitte schnell Ersatz, so kann ich nicht arbeiten.\n</candidates>\n\n<thread_hint>none</thread_hint>\n\n<mail>\nFrom: Kevin Albers <kevin.albers@nordkurs-logistik.example>\nSubject: outlook teams passwort\n\nhi outlook und teams fragen dauernd nach meinem passwort ich geb es ein und dann kommt das fenster gleich wieder letzte woche kam so ne meldung dass mein passwort bald abläuft hab ich weggeklickt keine ahnung ob das was damit zu tun hat kann so grad keine mails lesen bitte melden kevin\n</mail>",
+ "resolved_models": [
+  "claude-sonnet-5-6"
+ ]
+}

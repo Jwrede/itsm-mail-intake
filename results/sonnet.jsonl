@@ -1,0 +1,89 @@
+{"expect": "new", "got": "new", "items": [["ticket", 1]], "kind": "original", "mail": "O01", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 2]], "kind": "original", "mail": "O02", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 3]], "kind": "original", "mail": "O03", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 4]], "kind": "original", "mail": "O04", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 5]], "kind": "original", "mail": "O05", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 6]], "kind": "original", "mail": "O06", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 7]], "kind": "original", "mail": "O07", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 8]], "kind": "original", "mail": "O08", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 9]], "kind": "original", "mail": "O09", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 10]], "kind": "original", "mail": "O10", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 11]], "kind": "original", "mail": "O11", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 12]], "kind": "original", "mail": "O12", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 13]], "kind": "original", "mail": "O13", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 14]], "kind": "original", "mail": "O14", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 15]], "kind": "original", "mail": "O15", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 16]], "kind": "original", "mail": "O16", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 17]], "kind": "original", "mail": "O17", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 18]], "kind": "original", "mail": "O18", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 19]], "kind": "original", "mail": "O19", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 20]], "kind": "original", "mail": "O20", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 21]], "kind": "original", "mail": "O21", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 22]], "kind": "original", "mail": "O22", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 23]], "kind": "original", "mail": "O23", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 24]], "kind": "original", "mail": "O24", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 25]], "kind": "original", "mail": "O25", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 26]], "kind": "original", "mail": "O26", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 27]], "kind": "original", "mail": "O27", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 28]], "kind": "original", "mail": "O28", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 29]], "kind": "original", "mail": "O29", "ok": true, "phase": 1}
+{"expect": "new", "got": "new", "items": [["ticket", 30]], "kind": "original", "mail": "O30", "ok": true, "phase": 1}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 1]], "kind": "new_mail_reference", "mail": "M01", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 6]], "kind": "new_mail_reference", "mail": "M02", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_header", "mail": "M03", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 31]], "kind": "new_ticket", "mail": "M04", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 32]], "kind": "new_ticket", "mail": "M05", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 27]], "kind": "reply_thread", "mail": "M06", "ok": true, "phase": 2}
+{"expect": "duplicate", "got": "new_linked", "items": [["ticket", 33]], "kind": "duplicate", "mail": "M07", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 11]], "kind": "reply_subject_only", "mail": "M08", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 28]], "kind": "reply_subject_only", "mail": "M09", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 10]], "kind": "new_mail_reference", "mail": "M10", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 22]], "kind": "reply_thread", "mail": "M11", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "bounce", "mail": "M12", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 8]], "kind": "new_mail_reference", "mail": "M13", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 23]], "kind": "reply_thread", "mail": "M14", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 34]], "kind": "thread_new_topic", "mail": "M15", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "bounce", "mail": "M16", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 35]], "kind": "thread_new_topic", "mail": "M17", "ok": true, "phase": 2}
+{"expect": "duplicate", "got": "new_linked", "items": [["ticket", 36]], "kind": "duplicate", "mail": "M18", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_plain", "mail": "M19", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_plain", "mail": "M20", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 37]], "kind": "new_ticket", "mail": "M21", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 20]], "kind": "new_mail_reference", "mail": "M22", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 29]], "kind": "reply_subject_only", "mail": "M23", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 38]], "kind": "new_ticket", "mail": "M24", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_header", "mail": "M25", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 5]], "kind": "reply_thread", "mail": "M26", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 39]], "kind": "thread_new_topic", "mail": "M27", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 40]], "kind": "new_ticket", "mail": "M28", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_header", "mail": "M29", "ok": true, "phase": 2}
+{"expect": "duplicate", "got": "new_linked", "items": [["ticket", 41]], "kind": "duplicate", "mail": "M30", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 42]], "kind": "new_ticket", "mail": "M31", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 17]], "kind": "reply_to_own", "mail": "M32", "ok": true, "phase": 2}
+{"expect": "duplicate", "got": "new_linked", "items": [["ticket", 43]], "kind": "duplicate", "mail": "M33", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 44]], "kind": "new_ticket", "mail": "M34", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 30]], "kind": "reply_thread", "mail": "M35", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_plain", "mail": "M36", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_plain", "mail": "M37", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 45]], "kind": "new_ticket", "mail": "M38", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 46]], "kind": "thread_new_topic", "mail": "M39", "ok": true, "phase": 2}
+{"expect": "duplicate", "got": "review", "items": [], "kind": "duplicate", "mail": "M40", "ok": false, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 47]], "kind": "thread_new_topic", "mail": "M41", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_header", "mail": "M42", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 48]], "kind": "new_ticket", "mail": "M43", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 19]], "kind": "reply_to_own", "mail": "M44", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 24]], "kind": "reply_thread", "mail": "M45", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 4]], "kind": "reply_to_own", "mail": "M46", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 26]], "kind": "new_mail_reference", "mail": "M47", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_plain", "mail": "M48", "ok": true, "phase": 2}
+{"expect": "duplicate", "got": "review", "items": [], "kind": "duplicate", "mail": "M49", "ok": false, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 14]], "kind": "reply_subject_only", "mail": "M50", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 15]], "kind": "new_mail_reference", "mail": "M51", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 21]], "kind": "reply_subject_only", "mail": "M52", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 9]], "kind": "reply_to_own", "mail": "M53", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "ooo_header", "mail": "M54", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 2]], "kind": "reply_thread", "mail": "M55", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 49]], "kind": "new_ticket", "mail": "M56", "ok": true, "phase": 2}
+{"expect": "new", "got": "new", "items": [["ticket", 50]], "kind": "thread_new_topic", "mail": "M57", "ok": true, "phase": 2}
+{"expect": "followup", "got": "followup_right", "items": [["followup", 7]], "kind": "reply_to_own", "mail": "M58", "ok": true, "phase": 2}
+{"expect": "ignore", "got": "none", "items": [], "kind": "bounce", "mail": "M59", "ok": true, "phase": 2}

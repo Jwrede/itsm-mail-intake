@@ -1,0 +1,18 @@
+{
+ "config": "glpi-native",
+ "cost_usd": 0,
+ "desk_tickets": [],
+ "folders": {
+  "Accepted": 81,
+  "INBOX": 0,
+  "Ignored": 0,
+  "Processed": 0,
+  "Refused": 8,
+  "Review": 0
+ },
+ "followups": 23,
+ "latencies_ms": [],
+ "links": 0,
+ "model_calls": 0,
+ "tickets": 58
+}

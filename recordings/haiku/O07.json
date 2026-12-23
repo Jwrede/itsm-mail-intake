@@ -1,0 +1,18 @@
+{
+ "case": "O07",
+ "cost_usd": 0.00055463,
+ "duration_ms": 2481,
+ "effort": null,
+ "key": "a3025917af3846a7",
+ "model": "claude-haiku-5-5",
+ "output": {
+  "confidence": "high",
+  "decision": "new",
+  "reason": "A full quota on the shared sales mailbox is a new problem; no candidate covers mailbox capacity (#2 is a password-prompt issue for another user, a different symptom).",
+  "ticket": 0
+ },
+ "prompt": "<candidates>\n#1 from tobias.wendlandt@nordkurs-logistik.example: Tastatur kaputt\n  Kaffee über die Tastatur gekippt, jetzt gehen E, R und die Leertaste nicht mehr. Bitte schnell Ersatz, so kann ich nicht arbeiten.\n#2 from kevin.albers@nordkurs-logistik.example: outlook teams passwort\n  hi outlook und teams fragen dauernd nach meinem passwort ich geb es ein und dann kommt das fenster gleich wieder letzte woche kam so ne meldung dass mein passwort bald abläuft hab ich weggeklickt keine ahnung ob das was damit zu tun hat kann so grad keine mails lesen bitte melden kevin\n#3 from dr.annette.pfisterer@nordkurs-logistik.example: Fehler beim Sichern von Auslieferungen in VL01N\n  Sehr geehrte Damen und Herren, seit heute Vormittag gegen 10 Uhr können wir in unserem Team keine Auslieferungen mehr über die Transaktion VL01N anlegen. Nach der Eingabe aller Daten erscheint beim Sichern eine Fehlermeldung, und die Lieferung wird nicht gespeichert. Betroffen sind alle fünf Mitarbeiterinnen und Mitarbeiter im Versand, unabhängig vom Kundenauftrag. Bereits angelegte Lieferungen la\n#4 from frank.osterhagen@nordkurs-logistik.example: Bitte um Zugang und Berechtigungen\n  Sehr geehrte Kolleginnen und Kollegen, ich habe zum 1. Dezember die Stellvertretung der Einkaufsleitung übernommen und benötige daher bitte den entsprechenden Zugang und die Berechtigungen. Konkret geht es darum, dass ich Bestellungen in SAP freigeben können muss, wenn Herr Albers abwesend ist. Derzeit kann ich Bestellungen zwar ansehen, die Freigabe ist für mich aber nicht möglich. Die Zustimmung\n#5 from christine.haberland@nordkurs-logistik.example: Keine VPN-Verbindung für gesamten Außendienst seit heute Morgen\n  Sehr geehrte Damen und Herren, seit heute Morgen ca. 7:30 Uhr kann sich niemand aus unserem Außendienst mehr per VPN verbinden. Der Client meldet bei allen \"Verbindung zum Gateway fehlgeschlagen\". Betroffen sind nach meinem Stand rund 60 Kolleginnen und Kollegen bundesweit, die damit weder Aufträge erfassen noch auf Kundendaten zugreifen können. Neustarts und andere Netze (Hotspot, Hotel-WLAN) hab\n#6 from markus.oberle@nordkurs-logistik.example: Softwarecenter Fehler\n  Das Softwarecenter bringt beim Installieren von 7-Zip schon wieder nur \"Installation fehlgeschlagen (0x87D00607)\". Eilt nicht, nervt aber langsam.\n</candidates>\n\n<thread_hint>none</thread_hint>\n\n<mail>\nFrom: Henrike Albers <henrike.albers@nordkurs-logistik.example>\nSubject: Mailbox full - team cannot send customer quotes\n\nHello,\nour shared mailbox for customer quotes keeps showing \"mailbox almost full\" and since this morning my team can no longer send from it. We have the quarterly tender submissions due by Friday 12:00 and I cannot have my four people sitting there unable to send offers.\nPlease increase the quota or tell us what to archive, today. I expect a response within the next couple of hours.\nRegards,\nHenrike Albers\nHead of Sales Support\n</mail>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

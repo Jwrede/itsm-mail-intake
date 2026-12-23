@@ -1,0 +1,57 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest && pip install --no-deps -e .
+      - run: pytest -q
+      - name: Scenario is reproducible from the recorded generator answer
+        run: python eval/generate_mails.py && git diff --exit-code data/
+
+  e2e:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --no-deps -e .
+      - name: Pull images
+        run: |
+          docker pull -q glpi/glpi:11.0.14
+          docker pull -q mariadb:11.4
+          docker pull -q greenmail/standalone:2.1.7
+      - name: Replay all four configurations end to end (fresh GLPI + GreenMail each)
+        run: mail-intake measure --mode replay --out /tmp/results
+      - name: Results match the committed ones
+        run: |
+          mail-intake report --results /tmp/results > /dev/null
+          for f in glpi-native rules haiku sonnet; do
+            diff -u results/$f.jsonl /tmp/results/$f.jsonl
+            diff -u results/$f.meta.json /tmp/results/$f.meta.json
+          done
+          diff -u results/haiku.decisions.jsonl /tmp/results/haiku.decisions.jsonl
+          diff -u results/sonnet.decisions.jsonl /tmp/results/sonnet.decisions.jsonl
+          diff -u results/rules.decisions.jsonl /tmp/results/rules.decisions.jsonl
+          diff -u results/summary.json /tmp/results/summary.json
+          python scripts/readme_table.py --check
+      - name: GLPI logs
+        if: failure()
+        run: docker exec mi-glpi sh -c 'tail -n 60 /var/glpi/logs/php-errors.log /var/glpi/logs/mailgate.log' || true
