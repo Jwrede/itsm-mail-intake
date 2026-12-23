@@ -36,7 +36,8 @@ def parse(raw: bytes, uid: bytes = b"") -> Mail:
     if part is not None and part.get_content_type() == "text/html":
         body = re.sub(r"<[^>]+>", " ", body)
     headers = {k.lower(): str(v) for k, v in msg.items()}
-    return Mail(uid, str(msg.get("Message-ID", "")).strip(), addr.lower(), name, str(msg.get("Subject", "")),
+    subject = " ".join(str(msg.get("Subject", "")).split())  # header folding must not change the text
+    return Mail(uid, str(msg.get("Message-ID", "")).strip(), addr.lower(), name, subject,
                 body, headers, msg.get_content_type())
 
 

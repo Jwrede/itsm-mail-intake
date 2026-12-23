@@ -79,7 +79,7 @@
  },
  "sonnet": {
   "correct": 87,
-  "cost_usd": 2.2523,
+  "cost_usd": 2.2521,
   "duplicates": 6,
   "duplicates_linked": 4,
   "followups_expected": 24,
@@ -87,7 +87,7 @@
   "followups_right": 24,
   "followups_split": 0,
   "latency_p50_s": 1.665,
-  "latency_p95_s": 16.484,
+  "latency_p95_s": 16.574,
   "lost": 0,
   "machine": 13,
   "machine_written": 0,

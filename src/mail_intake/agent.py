@@ -6,6 +6,7 @@ so CI notices when the prompt, the candidates or the decisions before this mail 
 """
 from __future__ import annotations
 
+import difflib
 import hashlib
 import json
 import subprocess
@@ -95,7 +96,10 @@ class LLM:
             if rec.get("key") == key:
                 return LLMCall(rec["output"], rec["cost_usd"] or 0.0, rec["duration_ms"] or 0, rec.get("error", ""), True)
             if self.mode == "replay":
-                raise LLMError(f"recording {path} is for another prompt/model (key {rec.get('key')} != {key})")
+                diff = "".join(difflib.unified_diff(rec.get("prompt", "").splitlines(True), text.splitlines(True),
+                                                    "recorded", "now", n=1))
+                raise LLMError(f"recording {path} is for another prompt/model (key {rec.get('key')} != {key})\n"
+                               f"{diff[:3000]}")
         elif self.mode == "replay":
             raise LLMError(f"no recording {path}; run with --mode record")
         rec = self._call(text, sch)

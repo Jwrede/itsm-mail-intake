@@ -13,4 +13,4 @@
 | Sent to review (nothing written) | 0 | 0 | 9 | 2 |
 | Real mails lost (refused, nothing written) | 0 | 0 | 0 | 0 |
 | Model calls / cost (USD) | 0 / 0.00 | 0 / 0.00 | 78 / 0.12 | 78 / 2.25 |
-| Model latency p50 / p95 (s) | 0.0 / 0.0 | 0.0 / 0.0 | 2.3 / 11.7 | 1.7 / 16.5 |
+| Model latency p50 / p95 (s) | 0.0 / 0.0 | 0.0 / 0.0 | 2.3 / 11.7 | 1.7 / 16.6 |
